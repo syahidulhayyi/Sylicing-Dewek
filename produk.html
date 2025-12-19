@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body class="w-full bg-[#0096db]">
+
+<!-- NAVBAR -->
+<nav class="flex flex-col md:flex-row items-center md:justify-between gap-5 text-white font-semibold p-5">
+
+  <!-- LOGO -->
+  <div class="md:pl-10">
+    <a href="index.html">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc-QQl5xwh-AnTY1GuYb13AqjSZS-KS-oM3w&s"
+           class="h-[90px] rounded-full hover:scale-110 transition">
+    </a>
+  </div>
+
+  <!-- MENU + SOSIAL -->
+  <div class="flex flex-col md:flex-row items-center gap-4">
+
+    <ul class="flex flex-col md:flex-row gap-4 px-5 text-center">
+      <li><a href="index.html" class="text-yellow-300">HOME</a></li>
+      <li><a href="about.html" class="hover:text-yellow-200">ABOUT</a></li>
+      <li><a href="#" class="hover:text-yellow-200">PRODUCTS</a></li>
+      <li><a href="contact.html" class="hover:text-yellow-200">CONTACT</a></li>
+    </ul>
+
+    <div class="flex items-center gap-4 md:pr-5">
+      <div class="w-9 h-9 bg-pink-500 rounded-full flex items-center justify-center">
+        <i class="fa-brands fa-instagram"></i>
+      </div>
+      <div class="w-9 h-9 bg-pink-500 rounded-full flex items-center justify-center">
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+      <div class="w-9 h-9 bg-pink-500 rounded-full flex items-center justify-center">
+        <i class="fa-brands fa-facebook-f"></i>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- TITLE -->
+<section class="text-center mt-12 px-6">
+
+  <h1 class="text-4xl md:text-6xl font-extrabold text-white
+  [text-shadow:4px_4px_0px_#ffcf33] py-6">
+    OUR PRODUCTS
+  </h1>
+
+  <p class="text-base md:text-xl text-white mt-5 max-w-5xl mx-auto">
+    Anak-anak suka permen dan ibu-ibu suka anak-anak yang sehat.
+    <span class="text-yellow-300 font-semibold">Milkita</span> diperkaya dengan
+    <span class="text-yellow-400 font-semibold">10% Kalsium</span> dan
+    <span class="text-yellow-400 font-semibold">Gluten Free</span>.
+  </p>
+
+</section>
+
+<!-- PRODUCT GRID -->
+<section class="mt-20 px-6">
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10
+              justify-items-center"
+       style="animation: float 3s ease-in-out infinite;">
+
+    <!-- CARD -->
+    <!-- COPY CARD -->
+    <div class="bg-white w-[300px] h-[300px] rounded-xl flex flex-col items-center p-5 shadow-lg hover:scale-105 transition">
+      <p class="bg-[#F0FFF7] w-[100px] h-[100px] flex items-center justify-center rounded-xl text-5xl">🍦</p>
+      <h1 class="font-bold text-sm text-yellow-400 mt-4 text-center">Milkita Vanilla Shake Candy</h1>
+      <h2 class="font-bold text-lg text-green-500 mt-2">Candy</h2>
+      <p class="text-xs text-yellow-300 mt-2">Buy at:</p>
+      <button class="bg-green-500 text-white px-8 py-1 rounded-full mt-3 hover:scale-110 transition">BELI</button>
+    </div>
+
+    <div class="bg-white w-[300px] h-[300px] rounded-xl flex flex-col items-center p-5 shadow-lg hover:scale-105 transition">
+      <p class="bg-[#FFF1F6] w-[100px] h-[100px] flex items-center justify-center rounded-xl text-5xl">🍓</p>
+      <h1 class="font-bold text-sm text-yellow-400 mt-4 text-center">Milkita Strawberry Shake Candy</h1>
+      <h2 class="font-bold text-lg text-green-500 mt-2">Candy</h2>
+      <p class="text-xs text-yellow-300 mt-2">Buy at:</p>
+      <button class="bg-green-500 text-white px-8 py-1 rounded-full mt-3 hover:scale-110 transition">BELI</button>
+    </div>
+
+    <div class="bg-white w-[300px] h-[300px] rounded-xl flex flex-col items-center p-5 shadow-lg hover:scale-105 transition">
+      <p class="bg-[#F6F1FF] w-[100px] h-[100px] flex items-center justify-center rounded-xl text-5xl">🍭</p>
+      <h1 class="font-bold text-sm text-yellow-400 mt-4 text-center">Milkita Creamy Shake Lollipop</h1>
+      <h2 class="font-bold text-lg text-green-500 mt-2">Lollipop</h2>
+      <p class="text-xs text-yellow-300 mt-2">Buy at:</p>
+      <button class="bg-green-500 text-white px-8 py-1 rounded-full mt-3 hover:scale-110 transition">BELI</button>
+    </div>
+
+    <div class="bg-white w-[300px] h-[300px] rounded-xl flex flex-col items-center p-5 shadow-lg hover:scale-105 transition">
+      <p class="bg-[#F6F1FF] w-[100px] h-[100px] flex items-center justify-center rounded-xl text-5xl">🍈</p>
+      <h1 class="font-bold text-sm text-yellow-400 mt-4 text-center">Milkita Honeydew Shake Candy</h1>
+      <h2 class="font-bold text-lg text-green-500 mt-2">Candy</h2>
+      <button class="bg-green-500 text-white px-8 py-1 rounded-full mt-6 hover:scale-110 transition">BELI</button>
+    </div>
+
+    <div class="bg-white w-[300px] h-[300px] rounded-xl flex flex-col items-center p-5 shadow-lg hover:scale-105 transition">
+      <p class="bg-[#F6F1FF] w-[100px] h-[100px] flex items-center justify-center rounded-xl text-5xl">🍫</p>
+      <h1 class="font-bold text-sm text-yellow-400 mt-4 text-center">Milkita Chocolate Shake Candy</h1>
+      <h2 class="font-bold text-lg text-green-500 mt-2">Candy</h2>
+      <button class="bg-green-500 text-white px-8 py-1 rounded-full mt-6 hover:scale-110 transition">BELI</button>
+    </div>
+
+    <div class="bg-white w-[300px] h-[300px] rounded-xl flex flex-col items-center p-5 shadow-lg hover:scale-105 transition">
+      <p class="bg-[#F6F1FF] w-[100px] h-[100px] flex items-center justify-center rounded-xl text-5xl">☕</p>
+      <h1 class="font-bold text-sm text-yellow-400 mt-4 text-center">Milkita Cappuccino Shake Candy</h1>
+      <h2 class="font-bold text-lg text-green-500 mt-2">Candy</h2>
+      <button class="bg-green-500 text-white px-8 py-1 rounded-full mt-6 hover:scale-110 transition">BELI</button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PAGINATION -->
+<div class="flex justify-center gap-3 py-12">
+  <button class="px-3 py-1 border text-white rounded">&lt;</button>
+  <button class="px-3 py-1 bg-green-500 text-white rounded">1</button>
+  <button class="px-3 py-1 border text-white rounded">2</button>
+  <button class="px-3 py-1 border text-white rounded">&gt;</button>
+</div>
+
+<!-- FOOTER -->
+<section class="bg-[#006FA3] px-10 py-16">
+
+  <div class="flex flex-col md:flex-row gap-12 text-center md:text-left">
+
+    <div class="md:w-1/5">
+      <h1 class="text-3xl text-white pb-2">Milkita</h1>
+      <p class="text-white text-sm">9115 Dice Roads.<br>Suite No. 8</p>
+    </div>
+
+    <div class="md:w-2/5">
+      <p class="text-white/80 text-xs">
+        This site has info, games, ads, promos, and more!
+      </p>
+    </div>
+
+    <div class="md:w-1/3 text-white text-sm">
+      <p class="font-semibold">Subscribe!</p>
+      <div class="flex flex-col sm:flex-row gap-2 mt-2">
+        <input type="email" placeholder="Your email..." class="p-2 rounded text-black w-full">
+        <button class="bg-green-500 px-4 py-2 rounded">Go</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="border-t border-white/20 mt-10"></div>
+
+  <p class="text-center text-sm text-white/70 p-8">
+    © 2024 Unifam & Affiliates. All Rights Reserved.
+  </p>
+
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+</body>
+</html>
